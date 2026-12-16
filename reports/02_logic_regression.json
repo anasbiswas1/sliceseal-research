@@ -1,0 +1,13 @@
+{
+  "combinations": 19683,
+  "wrong_decisive": 0,
+  "seconds": 48.2,
+  "counts": {
+    "intact | clean | clean": 285,
+    "intact | violation | violation": 227,
+    "withheld | clean | clean": 1311,
+    "withheld | clean | incomplete": 9121,
+    "withheld | violation | incomplete": 5813,
+    "withheld | violation | violation": 2926
+  }
+}

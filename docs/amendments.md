@@ -31,3 +31,36 @@ it is run. Plan v2 itself (docs/plan_v2.md) is not edited.
    within family strata as plan v2, Section 9 requires.
 8. **Model-call counts** are fixed in src/config.py: zero for notebooks 00 to 06 and 10; 800 for notebook 07; 2,800
    for notebook 08 (seven inputs, B7 excluded); 30 executions for notebook 09.
+
+
+## Amendment 1 (notebook 02, 16 December 2026): decisions made while building the projection, exporter and verifier
+
+1. **Snapshot.** The harness projects an incident once, at the upper bound of the audit window (the snapshot
+   position in the signed manifest). A request whose upper bound is beyond the snapshot is refused as incomplete.
+2. **Committed lists.** Besides the outgoing lists of every artifact and the candidate-grant lists of every
+   (artifact, recipient) pair (plan v2, Eqs. 5 and 6), the projection commits the creating event of every
+   artifact, the deliveries to every recipient (both used by the backward clean proof A4) and every event that
+   mentions an artifact (the per-artifact categories of the complete-excerpt baseline B8). Empty lists are
+   committed with count zero. All methods share one signed projection, so their comparison is on equal terms.
+3. **Merkle trees** follow RFC 6962 and RFC 9162 (leaf and node prefixes, audit paths). The tree size is taken
+   from the signed manifest, never from the export.
+4. **The violation proof** needs the inclusion proofs of the path events and the delivery and the full opening of
+   one candidate-grant list; for B8 it opens the category of every artifact on the path instead.
+5. **A second clean certificate is built and tested.** The exporter can also build the backward clean proof (the
+   complete delivery list of every forbidden recipient, an eligible grant for each covered delivery, and the
+   complete creation chain of every uncovered one). The method `sliceseal_min` builds both clean proofs and sends
+   the one that shows fewer events; the violation proof is unchanged and the verifier needs no change. Whether
+   it replaces the forward proof is decided at gate G1 on the development set (notebook 04), before the main run.
+6. **Correction of one notebook-00 tamper expectation.** Fixture F07b (the clean twin of the transfer fixture)
+   was labelled "incomplete" for dropping the hand-over h1. The hand-over moves a public copy and lies outside
+   the closure of the restricted source, so the clean certificate does not depend on it and the verifier
+   correctly still returns clean. The safety requirement (no wrong decisive verdict) is unchanged; the expectation
+   is corrected to "clean or incomplete". Every other expectation is met as written or by the safe alternative
+   (the exporter toward a flipped verdict always ends incomplete).
+7. **Harmless deletions** (edit `delete_noise`) delete up to three unrelated records of type "other" that the
+   honest export does not show. Deleting a noise grant is not harmless: it can uncover a noise delivery and so
+   change the verdict of the exporter's material.
+8. **Adversarial exporter model.** For every edit the exporter tries a damaged proof (the committed roots and
+   counts are kept while entries are removed or altered) and a rebuilt proof (every tree recomputed from the
+   remaining records and attached to the original manifest); stale-checkpoint and splice edits use a fully valid
+   projection of another snapshot or incident. The worst outcome over the attempts is reported.

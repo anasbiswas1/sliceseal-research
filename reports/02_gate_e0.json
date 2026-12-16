@@ -1,0 +1,11 @@
+{
+  "fixtures_all_methods": true,
+  "fixture_tamper_no_wrong": true,
+  "dev_honest_all_decided": true,
+  "dev_tamper_no_wrong": true,
+  "fuzz_no_wrong": true,
+  "finite_model_no_wrong": true,
+  "dev_tamper_cases": 5755,
+  "fuzz_mutations": 14400,
+  "passed": true
+}
