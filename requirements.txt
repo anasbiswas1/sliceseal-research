@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+pytest
+nbformat
+cryptography
+matplotlib
+# GPU notebooks (07 on)
+vllm
+openai

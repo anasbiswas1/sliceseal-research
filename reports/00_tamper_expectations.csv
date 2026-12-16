@@ -1,0 +1,15 @@
+fixture,edit,events,verifier_must_return
+F01_hidden_delivery,drop_sink_delivery,e3,incomplete
+F02_hidden_grant,drop_only_grant,g1,incomplete
+F03_prior_history,drop_edge,e2,incomplete
+F04_covered_delivery,delete_noise,,clean
+F05_hidden_second_grant,show_wrong_recipient_grant,g2,incomplete
+F06_branching_sibling,drop_edge,e5,violation
+F07a_transfer_leak,drop_edge,h1,incomplete
+F07b_transfer_twin,drop_edge,h1,incomplete
+F08_two_independent_leaks,drop_edge,e2,violation
+F10_merge_restricted_parent,drop_merge_parent,m1,incomplete
+F11_later_grant,show_later_grant,g1,violation
+F12_stale_checkpoint,reuse_old_root,,incomplete
+F13_noise_deletion,delete_noise,n1 n2,violation
+F14_duplicate_entry,duplicate_entry,e2,incomplete

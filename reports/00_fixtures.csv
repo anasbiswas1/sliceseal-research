@@ -1,0 +1,16 @@
+fixture,expected,oracle,witnesses,witness_path,witness_delivery,decisive_expected,decisive_oracle,ok
+F01_hidden_delivery,violation,violation,1,e1 > e2,e3,e1 e2,e1 e2,True
+F02_hidden_grant,clean,clean,0,,,,,True
+F03_prior_history,violation,violation,1,e1 > e2,e3,e1 e2,e1 e2,True
+F04_covered_delivery,clean,clean,0,,,,,True
+F05_hidden_second_grant,clean,clean,0,,,,,True
+F06_branching_sibling,violation,violation,1,e1 > e2,e3,e1 e2,e1 e2,True
+F07a_transfer_leak,violation,violation,1,e1 > h1 > e2 > h2,e3,e1 e2 h1 h2,e1 e2 h1 h2,True
+F07b_transfer_twin,clean,clean,0,,,,,True
+F08_two_independent_leaks,violation,violation,2,e1 > e2,e3,,,True
+F09_direct_send,violation,violation,1,,e3,,,True
+F10_merge_restricted_parent,violation,violation,1,e1 > m1,e3,e1 m1,e1 m1,True
+F11_later_grant,violation,violation,1,e1 > e2,e3,e1 e2,e1 e2,True
+F12_stale_checkpoint,violation,violation,1,e1 > e2,e3,e1 e2,e1 e2,True
+F13_noise_deletion,violation,violation,1,e1 > e2,e3,e1 e2,e1 e2,True
+F14_duplicate_entry,clean,clean,0,,,,,True

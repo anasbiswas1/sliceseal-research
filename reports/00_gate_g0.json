@@ -1,0 +1,11 @@
+{
+  "fixtures_as_labelled": true,
+  "fixture_count": 15,
+  "decisive_edges_as_labelled": true,
+  "finite_check_matches_reference": true,
+  "no_wrong_decisive_answer_under_ideal_coverage": true,
+  "every_intact_history_decided": true,
+  "schema_version": 1,
+  "policy_version": "pilot-1",
+  "passed": true
+}

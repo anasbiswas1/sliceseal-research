@@ -1,1 +1,33 @@
 # sliceseal-research
+
+Verifying restricted data flows in selectively disclosed multi-agent traces.
+
+When several LLM agents hand work to each other, whether a security violation happened depends on relationships
+between records: was the report that left the organisation derived from the restricted document, and was that
+delivery approved. Ordinary privacy redaction keeps the sentences and destroys those relationships, so a violation
+can look clean; signatures on selected records cannot show that nothing was left out, so a clean history can be
+accused once a grant is hidden. SliceSeal is an export method for one audit question at a time: the harness signs one
+pseudonymised projection of the incident with complete per-version lists, the exporter selects the slice the
+question needs, and a short verifier returns violation (with a verified offending path), clean (with coverage of
+every reachable version) or incomplete. FlipPair is the benchmark of twin traces that are identical in every byte a
+checker receives and opposite in verdict.
+
+## Layout
+
+- `src/` code: configuration, event schema and canonical digests, the pilot policy and the independent full-history
+  oracle, hand-labelled fixtures, the finite specification check of the decision rules, statistics
+- `tests/` CPU tests
+- `notebooks/` numbered notebooks; each ends with the standard commit cell
+- `reports/` outputs of the notebooks
+- `docs/` plan v2 and amendments
+- `tools/commit_cell.py` the single commit step
+
+## Notebooks
+
+| Notebook | What it does | Hardware |
+|---|---|---|
+| 00 | Setup, plan v2 and amendment 0, configuration, event schema, pilot policy and oracle, fixtures F01 to F14, finite specification check, statistics; gate G0 | CPU, no model calls |
+
+## Licence
+
+MIT

@@ -1,0 +1,27 @@
+{
+  "clean | visible facts only": {
+    "clean": 8328,
+    "violation": 2389,
+    "incomplete": 0
+  },
+  "violation | visible facts only": {
+    "clean": 4601,
+    "violation": 4365,
+    "incomplete": 0
+  },
+  "clean | ideal coverage": {
+    "clean": 1740,
+    "violation": 0,
+    "incomplete": 8977
+  },
+  "violation | ideal coverage": {
+    "clean": 0,
+    "violation": 3587,
+    "incomplete": 5379
+  },
+  "intact_total": 512,
+  "intact_clean": 285,
+  "intact_violation": 227,
+  "combinations": 19683,
+  "seconds": 0.16
+}
