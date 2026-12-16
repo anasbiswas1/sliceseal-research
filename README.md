@@ -15,10 +15,13 @@ checker receives and opposite in verdict.
 ## Layout
 
 - `src/` code: configuration, event schema and canonical digests, the pilot policy and the independent full-history
-  oracle, hand-labelled fixtures, the finite specification check of the decision rules, statistics
+  oracle, fixtures, the finite specification check, statistics, the FlipPair simulator, disclosure probes, the signed
+  incident projection, exporter, verifier, tamper suite, baselines, linkage attacker, evaluation loops, local model
+  serving and the language-model studies, figures
 - `tests/` CPU tests
 - `notebooks/` numbered notebooks; each ends with the standard commit cell
 - `reports/` outputs of the notebooks
+- `figures/` figures of the paper (600 dpi)
 - `docs/` plan v2 and amendments
 - `tools/commit_cell.py` the single commit step
 
@@ -27,6 +30,7 @@ checker receives and opposite in verdict.
 | Notebook | What it does | Hardware |
 |---|---|---|
 | 00 | Setup, plan v2 and amendment 0, configuration, event schema, pilot policy and oracle, fixtures F01 to F14, finite specification check, statistics; gate G0 | CPU, no model calls |
+| 01 | FlipPair simulator (six twin families, noise, unconditioned workflows, cross-incident groups, scaling traces) and disclosure probes; the development set of 120 pairs with acceptance on the full placeholder view | CPU, no model calls |
 
 ## Licence
 

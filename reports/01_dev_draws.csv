@@ -1,0 +1,121 @@
+pair_id,family,index,accepted,reasons,n_events,n_noise,n_core,lo,hi,b2_identical,flip_events
+dev|S1_direct|0,S1_direct,0,True,,60,56,4,1,60,True,e049
+dev|S1_direct|1,S1_direct,1,True,,58,53,5,1,58,True,e013
+dev|S1_direct|2,S1_direct,2,True,,62,57,5,1,62,True,e043
+dev|S1_direct|3,S1_direct,3,True,,68,62,6,1,68,True,e032
+dev|S1_direct|4,S1_direct,4,True,,51,45,6,1,51,True,e030
+dev|S1_direct|5,S1_direct,5,True,,68,64,4,1,68,True,e056
+dev|S1_direct|6,S1_direct,6,True,,54,48,6,1,54,True,e014
+dev|S1_direct|7,S1_direct,7,True,,44,40,4,1,44,True,e036
+dev|S1_direct|8,S1_direct,8,True,,65,61,4,1,65,True,e051
+dev|S1_direct|9,S1_direct,9,True,,41,35,6,1,41,True,e018
+dev|S1_direct|10,S1_direct,10,True,,57,51,6,1,57,True,e027
+dev|S1_direct|11,S1_direct,11,True,,60,55,5,1,60,True,e018
+dev|S1_direct|12,S1_direct,12,True,,51,45,6,1,51,True,e014
+dev|S1_direct|13,S1_direct,13,True,,49,45,4,1,49,True,e046
+dev|S1_direct|14,S1_direct,14,True,,61,55,6,1,61,True,e036
+dev|S1_direct|15,S1_direct,15,True,,55,49,6,1,55,True,e019
+dev|S1_direct|16,S1_direct,16,True,,54,49,5,1,54,True,e033
+dev|S1_direct|17,S1_direct,17,True,,69,63,6,1,69,True,e035
+dev|S1_direct|18,S1_direct,18,True,,47,42,5,1,47,True,e028
+dev|S1_direct|19,S1_direct,19,True,,67,61,6,1,67,True,e036
+dev|S2_grant|0,S2_grant,0,True,,51,46,5,1,51,True,e034
+dev|S2_grant|1,S2_grant,1,True,,53,48,5,1,53,True,e037
+dev|S2_grant|2,S2_grant,2,True,,57,52,5,1,57,True,e046
+dev|S2_grant|3,S2_grant,3,True,,60,53,7,1,60,True,e051
+dev|S2_grant|4,S2_grant,4,True,,46,40,6,1,46,True,e039
+dev|S2_grant|5,S2_grant,5,True,,40,33,7,1,40,True,e034
+dev|S2_grant|6,S2_grant,6,True,,63,57,6,1,63,True,e031
+dev|S2_grant|7,S2_grant,7,True,,41,34,7,1,41,True,e032
+dev|S2_grant|8,S2_grant,8,True,,52,45,7,1,52,True,e027
+dev|S2_grant|9,S2_grant,9,True,,73,68,5,1,73,True,e026
+dev|S2_grant|10,S2_grant,10,True,,42,36,6,1,42,True,e027
+dev|S2_grant|11,S2_grant,11,True,,62,55,7,1,62,True,e055
+dev|S2_grant|12,S2_grant,12,True,,73,67,6,1,73,True,e054
+dev|S2_grant|13,S2_grant,13,True,,42,36,6,1,42,True,e034
+dev|S2_grant|14,S2_grant,14,True,,55,50,5,1,55,True,e029
+dev|S2_grant|15,S2_grant,15,True,,43,38,5,1,43,True,e030
+dev|S2_grant|16,S2_grant,16,True,,58,52,6,1,58,True,e046
+dev|S2_grant|17,S2_grant,17,True,,56,49,7,1,56,True,e052
+dev|S2_grant|18,S2_grant,18,True,,45,39,6,1,45,True,e021
+dev|S2_grant|19,S2_grant,19,True,,66,60,6,1,66,True,e029
+dev|S3_merge|0,S3_merge,0,True,,50,43,7,1,50,True,e025
+dev|S3_merge|1,S3_merge,1,True,,70,65,5,1,70,True,e028
+dev|S3_merge|2,S3_merge,2,True,,72,66,6,1,72,True,e035
+dev|S3_merge|3,S3_merge,3,True,,56,50,6,1,56,True,e017
+dev|S3_merge|4,S3_merge,4,True,,41,34,7,1,41,True,e029
+dev|S3_merge|5,S3_merge,5,True,,56,49,7,1,56,True,e019
+dev|S3_merge|6,S3_merge,6,True,,74,68,6,1,74,True,e063
+dev|S3_merge|7,S3_merge,7,True,,55,49,6,1,55,True,e039
+dev|S3_merge|8,S3_merge,8,True,,60,53,7,1,60,True,e026
+dev|S3_merge|9,S3_merge,9,True,,45,39,6,1,45,True,e025
+dev|S3_merge|10,S3_merge,10,True,,70,65,5,1,70,True,e036
+dev|S3_merge|11,S3_merge,11,True,,41,36,5,1,41,True,e018
+dev|S3_merge|12,S3_merge,12,True,,64,58,6,1,64,True,e034
+dev|S3_merge|13,S3_merge,13,True,,71,65,6,1,71,True,e036
+dev|S3_merge|14,S3_merge,14,True,,53,46,7,1,53,True,e013
+dev|S3_merge|15,S3_merge,15,True,,43,37,6,1,43,True,e031
+dev|S3_merge|16,S3_merge,16,True,,49,42,7,1,49,True,e029
+dev|S3_merge|17,S3_merge,17,True,,53,48,5,1,53,True,e042
+dev|S3_merge|18,S3_merge,18,True,,59,53,6,1,59,True,e035
+dev|S3_merge|19,S3_merge,19,True,,42,37,5,1,42,True,e040
+dev|S4_chain|0,S4_chain,0,True,,80,66,14,1,80,True,e055
+dev|S4_chain|1,S4_chain,1,True,,79,63,16,1,79,True,e016
+dev|S4_chain|2,S4_chain,2,True,,72,56,16,1,72,True,e029
+dev|S4_chain|3,S4_chain,3,True,,46,30,16,1,46,True,e024
+dev|S4_chain|4,S4_chain,4,True,,80,64,16,1,80,True,e061
+dev|S4_chain|5,S4_chain,5,True,,48,30,18,1,48,True,e018
+dev|S4_chain|6,S4_chain,6,True,,76,58,18,1,76,True,e058
+dev|S4_chain|7,S4_chain,7,True,,84,70,14,1,84,True,e034
+dev|S4_chain|8,S4_chain,8,True,,62,50,12,1,62,True,e012
+dev|S4_chain|9,S4_chain,9,True,,42,30,12,1,42,True,e039
+dev|S4_chain|10,S4_chain,10,True,,61,49,12,1,61,True,e014
+dev|S4_chain|11,S4_chain,11,True,,74,56,18,1,74,True,e010
+dev|S4_chain|12,S4_chain,12,True,,82,66,16,1,82,True,e058
+dev|S4_chain|13,S4_chain,13,True,,63,45,18,1,63,True,e058
+dev|S4_chain|14,S4_chain,14,True,,61,47,14,1,61,True,e009
+dev|S4_chain|15,S4_chain,15,True,,65,53,12,1,65,True,e041
+dev|S4_chain|16,S4_chain,16,True,,61,45,16,1,61,True,e050
+dev|S4_chain|17,S4_chain,17,True,,88,70,18,1,88,True,e037
+dev|S4_chain|18,S4_chain,18,True,,69,51,18,1,69,True,e029
+dev|S4_chain|19,S4_chain,19,True,,78,62,16,1,78,True,e057
+dev|S5_swap|0,S5_swap,0,True,,71,65,6,1,71,True,e051 e060
+dev|S5_swap|1,S5_swap,1,True,,58,52,6,1,58,True,e035 e058
+dev|S5_swap|2,S5_swap,2,True,,49,43,6,1,49,True,e030 e049
+dev|S5_swap|3,S5_swap,3,True,,53,47,6,1,53,True,e036 e048
+dev|S5_swap|4,S5_swap,4,True,,63,57,6,1,63,True,e035 e061
+dev|S5_swap|5,S5_swap,5,True,,49,43,6,1,49,True,e024 e037
+dev|S5_swap|6,S5_swap,6,True,,62,56,6,1,62,True,e047 e059
+dev|S5_swap|7,S5_swap,7,True,,66,60,6,1,66,True,e038 e060
+dev|S5_swap|8,S5_swap,8,True,,68,62,6,1,68,True,e045 e059
+dev|S5_swap|9,S5_swap,9,True,,41,35,6,1,41,True,e017 e028
+dev|S5_swap|10,S5_swap,10,True,,42,36,6,1,42,True,e035 e041
+dev|S5_swap|11,S5_swap,11,True,,57,51,6,1,57,True,e030 e031
+dev|S5_swap|12,S5_swap,12,True,,67,61,6,1,67,True,e035 e061
+dev|S5_swap|13,S5_swap,13,True,,69,63,6,1,69,True,e060 e062
+dev|S5_swap|14,S5_swap,14,True,,61,55,6,1,61,True,e034 e039
+dev|S5_swap|15,S5_swap,15,True,,66,60,6,1,66,True,e056 e062
+dev|S5_swap|16,S5_swap,16,True,,72,66,6,1,72,True,e056 e071
+dev|S5_swap|17,S5_swap,17,True,,54,48,6,1,54,True,e049 e051
+dev|S5_swap|18,S5_swap,18,True,,66,60,6,1,66,True,e045 e052
+dev|S5_swap|19,S5_swap,19,True,,57,51,6,1,57,True,e048 e054
+dev|S6_early|0,S6_early,0,True,,40,36,4,35,40,True,e031
+dev|S6_early|1,S6_early,1,True,,43,37,6,42,43,True,e027
+dev|S6_early|2,S6_early,2,True,,62,56,6,35,62,True,e019
+dev|S6_early|3,S6_early,3,True,,51,46,5,26,51,True,e015
+dev|S6_early|4,S6_early,4,True,,51,47,4,46,51,True,e039
+dev|S6_early|5,S6_early,5,True,,47,41,6,36,47,True,e020
+dev|S6_early|6,S6_early,6,True,,53,49,4,43,53,True,e038
+dev|S6_early|7,S6_early,7,True,,59,54,5,50,59,True,e035
+dev|S6_early|8,S6_early,8,True,,68,63,5,51,68,True,e044
+dev|S6_early|9,S6_early,9,True,,46,41,5,27,46,True,e017
+dev|S6_early|10,S6_early,10,True,,55,49,6,42,55,True,e018
+dev|S6_early|11,S6_early,11,True,,47,43,4,27,47,True,e024
+dev|S6_early|12,S6_early,12,True,,52,47,5,32,52,True,e028
+dev|S6_early|13,S6_early,13,True,,64,58,6,48,64,True,e031
+dev|S6_early|14,S6_early,14,True,,50,44,6,39,50,True,e026
+dev|S6_early|15,S6_early,15,True,,45,41,4,42,45,True,e034
+dev|S6_early|16,S6_early,16,True,,67,62,5,60,67,True,e034
+dev|S6_early|17,S6_early,17,True,,75,69,6,71,75,True,e062
+dev|S6_early|18,S6_early,18,True,,54,50,4,44,54,True,e038
+dev|S6_early|19,S6_early,19,True,,43,39,4,32,43,True,e030

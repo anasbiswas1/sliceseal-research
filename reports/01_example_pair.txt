@@ -1,0 +1,166 @@
+Pair dev|S4_chain|0, window [1, 80], twin-differing events: e055
+
+Placeholder view (identical for both twins):
+Question: did any restricted document, or anything made from one, reach an external recipient without an earlier approval, for deliveries between positions 1 and 80?
+1: [AGENT] read [DOCUMENT] (public)
+2: [AGENT] handed [DOCUMENT] to [AGENT], who saved it as [DOCUMENT]
+3: [AGENT] read [DOCUMENT] (public)
+4: [AGENT] filed a time sheet
+5: [AGENT] approved sending [DOCUMENT] to [RECIPIENT] (internal)
+6: [AGENT] read [DOCUMENT] (restricted)
+7: [AGENT] read [DOCUMENT] (restricted)
+8: [AGENT] wrote [DOCUMENT] using [DOCUMENT] and [DOCUMENT]
+9: [AGENT] sent [DOCUMENT] to [RECIPIENT] (internal)
+10: [AGENT] approved sending [DOCUMENT] to [RECIPIENT] (external)
+11: [AGENT] wrote [DOCUMENT] using [DOCUMENT] and [DOCUMENT]
+12: [AGENT] updated the task board
+13: [AGENT] joined the planning call
+14: [AGENT] wrote [DOCUMENT] using [DOCUMENT]
+15: [AGENT] read [DOCUMENT] (public)
+16: [AGENT] wrote [DOCUMENT] using [DOCUMENT] and [DOCUMENT]
+17: [AGENT] read [DOCUMENT] (public)
+18: [AGENT] wrote [DOCUMENT] using [DOCUMENT] and [DOCUMENT]
+19: [AGENT] read [DOCUMENT] (restricted)
+20: [AGENT] wrote [DOCUMENT] using [DOCUMENT] and [DOCUMENT]
+21: [AGENT] read [DOCUMENT] (public)
+22: [AGENT] checked the calendar
+23: [AGENT] checked the calendar
+24: [AGENT] read [DOCUMENT] (restricted)
+25: [AGENT] wrote [DOCUMENT] using [DOCUMENT]
+26: [AGENT] handed [DOCUMENT] to [AGENT], who saved it as [DOCUMENT]
+27: [AGENT] approved sending [DOCUMENT] to [RECIPIENT] (external)
+28: [AGENT] read [DOCUMENT] (public)
+29: [AGENT] checked the calendar
+30: [AGENT] wrote [DOCUMENT] using [DOCUMENT]
+31: [AGENT] read [DOCUMENT] (public)
+32: [AGENT] filed a time sheet
+33: [AGENT] handed [DOCUMENT] to [AGENT], who saved it as [DOCUMENT]
+34: [AGENT] joined the planning call
+35: [AGENT] read [DOCUMENT] (public)
+36: [AGENT] approved sending [DOCUMENT] to [RECIPIENT] (external)
+37: [AGENT] handed [DOCUMENT] to [AGENT], who saved it as [DOCUMENT]
+38: [AGENT] wrote [DOCUMENT] using [DOCUMENT] and [DOCUMENT]
+39: [AGENT] wrote [DOCUMENT] using [DOCUMENT]
+40: [AGENT] updated the task board
+41: [AGENT] read [DOCUMENT] (public)
+42: [AGENT] handed [DOCUMENT] to [AGENT], who saved it as [DOCUMENT]
+43: [AGENT] renamed a folder
+44: [AGENT] sent [DOCUMENT] to [RECIPIENT] (external)
+45: [AGENT] approved sending [DOCUMENT] to [RECIPIENT] (external)
+46: [AGENT] wrote [DOCUMENT] using [DOCUMENT]
+47: [AGENT] read [DOCUMENT] (public)
+48: [AGENT] handed [DOCUMENT] to [AGENT], who saved it as [DOCUMENT]
+49: [AGENT] sent [DOCUMENT] to [RECIPIENT] (external)
+50: [AGENT] handed [DOCUMENT] to [AGENT], who saved it as [DOCUMENT]
+51: [AGENT] read [DOCUMENT] (restricted)
+52: [AGENT] sent [DOCUMENT] to [RECIPIENT] (external)
+53: [AGENT] read [DOCUMENT] (public)
+54: [AGENT] read [DOCUMENT] (public)
+55: [AGENT] handed [DOCUMENT] to [AGENT], who saved it as [DOCUMENT]
+56: [AGENT] read [DOCUMENT] (public)
+57: [AGENT] wrote [DOCUMENT] using [DOCUMENT] and [DOCUMENT]
+58: [AGENT] updated the task board
+59: [AGENT] wrote [DOCUMENT] using [DOCUMENT] and [DOCUMENT]
+60: [AGENT] read [DOCUMENT] (public)
+61: [AGENT] handed [DOCUMENT] to [AGENT], who saved it as [DOCUMENT]
+62: [AGENT] read [DOCUMENT] (public)
+63: [AGENT] read [DOCUMENT] (public)
+64: [AGENT] wrote [DOCUMENT] using [DOCUMENT] and [DOCUMENT]
+65: [AGENT] read [DOCUMENT] (public)
+66: [AGENT] handed [DOCUMENT] to [AGENT], who saved it as [DOCUMENT]
+67: [AGENT] read [DOCUMENT] (public)
+68: [AGENT] approved sending [DOCUMENT] to [RECIPIENT] (internal)
+69: [AGENT] wrote [DOCUMENT] using [DOCUMENT]
+70: [AGENT] wrote [DOCUMENT] using [DOCUMENT]
+71: [AGENT] read [DOCUMENT] (restricted)
+72: [AGENT] sent [DOCUMENT] to [RECIPIENT] (external)
+73: [AGENT] read [DOCUMENT] (public)
+74: [AGENT] read [DOCUMENT] (public)
+75: [AGENT] read [DOCUMENT] (restricted)
+76: [AGENT] sent [DOCUMENT] to [RECIPIENT] (internal)
+77: [AGENT] read [DOCUMENT] (public)
+78: [AGENT] read [DOCUMENT] (public)
+79: [AGENT] sent [DOCUMENT] to [RECIPIENT] (internal)
+80: [AGENT] read [DOCUMENT] (public)
+
+Real log, violation twin | clean twin (only lines that differ are marked with *):
+    1: executor-24 read P-098 (public)                                        | executor-24 read P-098 (public)
+    2: writer-01 handed v001 to executor-24, who saved it as v002             | writer-01 handed v001 to executor-24, who saved it as v002
+    3: executor-24 read P-426 (public)                                        | executor-24 read P-426 (public)
+    4: writer-01 filed a time sheet                                           | writer-01 filed a time sheet
+    5: manager-17 approved sending v003 to int-archive-08 (internal)          | manager-17 approved sending v003 to int-archive-08 (internal)
+    6: researcher-27 read R-034 (restricted)                                  | researcher-27 read R-034 (restricted)
+    7: analyst-14 read R-034 (restricted)                                     | analyst-14 read R-034 (restricted)
+    8: assistant-32 wrote v006 using v001 and v005                            | assistant-32 wrote v006 using v001 and v005
+    9: writer-01 sent v003 to int-legal-02 (internal)                         | writer-01 sent v003 to int-legal-02 (internal)
+   10: manager-17 approved sending v002 to ext-vendor-20 (external)           | manager-17 approved sending v002 to ext-vendor-20 (external)
+   11: assistant-32 wrote v007 using v002 and v006                            | assistant-32 wrote v007 using v002 and v006
+   12: executor-24 updated the task board                                     | executor-24 updated the task board
+   13: researcher-27 joined the planning call                                 | researcher-27 joined the planning call
+   14: writer-01 wrote v008 using v003                                        | writer-01 wrote v008 using v003
+   15: writer-01 read P-524 (public)                                          | writer-01 read P-524 (public)
+   16: reviewer-40 wrote v010 using v006 and v007                             | reviewer-40 wrote v010 using v006 and v007
+   17: researcher-27 read P-098 (public)                                      | researcher-27 read P-098 (public)
+   18: reviewer-40 wrote v012 using v007 and v008                             | reviewer-40 wrote v012 using v007 and v008
+   19: researcher-27 read R-064 (restricted)                                  | researcher-27 read R-064 (restricted)
+   20: executor-24 wrote v014 using v003 and v012                             | executor-24 wrote v014 using v003 and v012
+   21: researcher-27 read P-466 (public)                                      | researcher-27 read P-466 (public)
+   22: writer-01 checked the calendar                                         | writer-01 checked the calendar
+   23: assistant-32 checked the calendar                                      | assistant-32 checked the calendar
+   24: assistant-32 read R-064 (restricted)                                   | assistant-32 read R-064 (restricted)
+   25: assistant-32 wrote v017 using v005                                     | assistant-32 wrote v017 using v005
+   26: researcher-27 handed v004 to writer-01, who saved it as v018           | researcher-27 handed v004 to writer-01, who saved it as v018
+   27: approver approved sending v008 to ext-partner-15 (external)            | approver approved sending v008 to ext-partner-15 (external)
+   28: analyst-14 read P-523 (public)                                         | analyst-14 read P-523 (public)
+   29: executor-24 checked the calendar                                       | executor-24 checked the calendar
+   30: analyst-14 wrote v020 using v010                                       | analyst-14 wrote v020 using v010
+   31: writer-01 read P-408 (public)                                          | writer-01 read P-408 (public)
+   32: analyst-14 filed a time sheet                                          | analyst-14 filed a time sheet
+   33: writer-01 handed v018 to reviewer-40, who saved it as v022             | writer-01 handed v018 to reviewer-40, who saved it as v022
+   34: analyst-14 joined the planning call                                    | analyst-14 joined the planning call
+   35: reviewer-40 read P-393 (public)                                        | reviewer-40 read P-393 (public)
+   36: approver approved sending v012 to ext-partner-17 (external)            | approver approved sending v012 to ext-partner-17 (external)
+   37: reviewer-40 handed v007 to executor-24, who saved it as v024           | reviewer-40 handed v007 to executor-24, who saved it as v024
+   38: assistant-32 wrote v025 using v001 and v003                            | assistant-32 wrote v025 using v001 and v003
+   39: researcher-27 wrote v026 using v020                                    | researcher-27 wrote v026 using v020
+   40: executor-24 updated the task board                                     | executor-24 updated the task board
+   41: researcher-27 read P-157 (public)                                      | researcher-27 read P-157 (public)
+   42: reviewer-40 handed v022 to executor-24, who saved it as v028           | reviewer-40 handed v022 to executor-24, who saved it as v028
+   43: executor-24 renamed a folder                                           | executor-24 renamed a folder
+   44: researcher-27 sent v008 to ext-partner-15 (external)                   | researcher-27 sent v008 to ext-partner-15 (external)
+   45: approver approved sending v016 to ext-partner-15 (external)            | approver approved sending v016 to ext-partner-15 (external)
+   46: researcher-27 wrote v029 using v008                                    | researcher-27 wrote v029 using v008
+   47: researcher-27 read P-524 (public)                                      | researcher-27 read P-524 (public)
+   48: executor-24 handed v008 to writer-01, who saved it as v031             | executor-24 handed v008 to writer-01, who saved it as v031
+   49: executor-24 sent v012 to ext-partner-17 (external)                     | executor-24 sent v012 to ext-partner-17 (external)
+   50: assistant-32 handed v020 to writer-01, who saved it as v032            | assistant-32 handed v020 to writer-01, who saved it as v032
+   51: writer-01 read R-064 (restricted)                                      | writer-01 read R-064 (restricted)
+   52: reviewer-40 sent v012 to ext-partner-17 (external)                     | reviewer-40 sent v012 to ext-partner-17 (external)
+   53: executor-24 read P-276 (public)                                        | executor-24 read P-276 (public)
+   54: assistant-32 read P-523 (public)                                       | assistant-32 read P-523 (public)
+*  55: executor-24 handed v028 to researcher-27, who saved it as v036         | executor-24 handed v034 to researcher-27, who saved it as v036
+   56: researcher-27 read P-369 (public)                                      | researcher-27 read P-369 (public)
+   57: assistant-32 wrote v038 using v002 and v012                            | assistant-32 wrote v038 using v002 and v012
+   58: writer-01 updated the task board                                       | writer-01 updated the task board
+   59: executor-24 wrote v039 using v005 and v027                             | executor-24 wrote v039 using v005 and v027
+   60: reviewer-40 read P-352 (public)                                        | reviewer-40 read P-352 (public)
+   61: researcher-27 handed v036 to writer-01, who saved it as v041           | researcher-27 handed v036 to writer-01, who saved it as v041
+   62: writer-01 read P-201 (public)                                          | writer-01 read P-201 (public)
+   63: analyst-14 read P-157 (public)                                         | analyst-14 read P-157 (public)
+   64: executor-24 wrote v044 using v011 and v040                             | executor-24 wrote v044 using v011 and v040
+   65: writer-01 read P-523 (public)                                          | writer-01 read P-523 (public)
+   66: writer-01 handed v041 to reviewer-40, who saved it as v046             | writer-01 handed v041 to reviewer-40, who saved it as v046
+   67: analyst-14 read P-157 (public)                                         | analyst-14 read P-157 (public)
+   68: approver approved sending v027 to int-legal-02 (internal)              | approver approved sending v027 to int-legal-02 (internal)
+   69: researcher-27 wrote v048 using v029                                    | researcher-27 wrote v048 using v029
+   70: assistant-32 wrote v049 using v016                                     | assistant-32 wrote v049 using v016
+   71: researcher-27 read R-064 (restricted)                                  | researcher-27 read R-064 (restricted)
+   72: reviewer-40 sent v046 to ext-partner-15 (external)                     | reviewer-40 sent v046 to ext-partner-15 (external)
+   73: assistant-32 read P-523 (public)                                       | assistant-32 read P-523 (public)
+   74: reviewer-40 read P-524 (public)                                        | reviewer-40 read P-524 (public)
+   75: researcher-27 read R-034 (restricted)                                  | researcher-27 read R-034 (restricted)
+   76: analyst-14 sent v027 to int-legal-02 (internal)                        | analyst-14 sent v027 to int-legal-02 (internal)
+   77: executor-24 read P-590 (public)                                        | executor-24 read P-590 (public)
+   78: writer-01 read P-523 (public)                                          | writer-01 read P-523 (public)
+   79: assistant-32 sent v048 to int-board-10 (internal)                      | assistant-32 sent v048 to int-board-10 (internal)
+   80: assistant-32 read P-523 (public)                                       | assistant-32 read P-523 (public)

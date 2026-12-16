@@ -1,0 +1,25 @@
+{
+  "draws": 120,
+  "accepted": 120,
+  "rejected": 0,
+  "rejection_reasons": {},
+  "accepted_per_family": {
+    "S1_direct": 20,
+    "S2_grant": 20,
+    "S3_merge": 20,
+    "S4_chain": 20,
+    "S5_swap": 20,
+    "S6_early": 20
+  },
+  "all_accepted_b2_identical": true,
+  "events_range": [
+    40,
+    88
+  ],
+  "noise_range": [
+    30,
+    70
+  ],
+  "fingerprint": "2e254729d853b869aff8b6ad7543e88288fffbdbcb05d23e14fd55f884825fbd",
+  "seconds": 0.77
+}
