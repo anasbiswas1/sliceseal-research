@@ -328,13 +328,13 @@ def fig_unconditioned(table, path):
     t = table.groupby("method").apply(lambda g: pd.Series({"correct": (g.correct * g.n).sum() / g.n.sum(),
                                                            "decided": (g.decided * g.n).sum() / g.n.sum()}))
     order = [m for m in order if m in t.index]
-    fig, ax = plt.subplots(figsize=(3.5, 2.2))
+    fig, ax = plt.subplots(figsize=(4.6, 2.4))
     y = np.arange(len(order))[::-1]
     ax.barh(y, [t.loc[m, "correct"] for m in order], color=[colour(m) for m in order], height=0.6)
     for yy, m in zip(y, order):
         v = t.loc[m, "correct"]
         ax.text(v + 0.02, yy, f"{v:.2f}", va="center", fontsize=6.2, color=INK)
     ax.set_yticks(y); ax.set_yticklabels([NAMES[m] for m in order])
-    ax.set_xlim(0, 1.15); ax.set_xlabel("Workflows judged correctly (1,000 sampled)")
+    ax.set_xlim(0, 1.15); ax.set_xlabel("Share of workflows judged correctly\n(1,000 sampled with no twin filter)")
     fig.tight_layout()
     return save(fig, path)
