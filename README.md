@@ -40,6 +40,7 @@ checker receives and opposite in verdict.
 | 07b | B6 ledgers again with a doubled token limit; E7b with the needed fact in a remembered document (amendment 5) | GPU (any card), resumable, 860 calls |
 | 08 | Figures (600 dpi) and final tables | CPU, no model calls |
 | 08b | Figure 9 redrawn wider so its axis label is not cut | CPU, no model calls |
+| 08c | All nine figures redrawn in the house style of the series (icon diagrams, highlighted result charts), PNG and PDF | CPU, no model calls |
 
 ## Licence
 
