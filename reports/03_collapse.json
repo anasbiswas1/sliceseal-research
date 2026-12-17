@@ -1,0 +1,6 @@
+{
+  "B3_equals_B2": true,
+  "B3n_equals_B5": true,
+  "B3n_delta_equals_B5": true,
+  "note": "B3 and B3n are collapsed into B2 and B5 in the main tables; B3n stays in the linkage study because its identifiers differ from B5's."
+}

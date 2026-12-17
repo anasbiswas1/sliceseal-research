@@ -32,6 +32,7 @@ checker receives and opposite in verdict.
 | 00 | Setup, plan v2 and amendment 0, configuration, event schema, pilot policy and oracle, fixtures F01 to F14, finite specification check, statistics; gate G0 | CPU, no model calls |
 | 01 | FlipPair simulator (six twin families, noise, unconditioned workflows, cross-incident groups, scaling traces) and disclosure probes; the development set of 120 pairs with acceptance on the full placeholder view | CPU, no model calls |
 | 02 | Signed incident projection, exporter, verifier and tamper suite; E0 on the fixtures and the development set, fuzzing, the finite model through the real verifier, worked examples; amendment 1 | CPU, no model calls |
+| 03 | Baselines B1 to B8 and ablations A1, A2, A4, linkage attacker and evaluation loops; every method on the development set; collapse check | CPU, no model calls |
 
 ## Licence
 
