@@ -1,0 +1,16 @@
+{
+  "g0": true,
+  "e0": true,
+  "g1": true,
+  "g2_mandatory": true,
+  "g2_primary_met": true,
+  "b8_equivalent": false,
+  "final_method": "SliceSeal-M",
+  "main_pairs": 1200,
+  "final_wrong_under_tampering": 0,
+  "final_tamper_cases": 11506,
+  "llm_dry_run": false,
+  "llm_calls": 4520,
+  "verifier_correct_signed_renderings": 1.0,
+  "consistent": true
+}

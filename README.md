@@ -38,6 +38,7 @@ checker receives and opposite in verdict.
 | 06 | E4 ablations, E5 scaling and gate G2 (amendment 3) | CPU, no model calls |
 | 07 | Language-model studies with Qwen2.5-7B-Instruct served locally: E6 ledgers (B6) and the LLM auditor over seven renderings; E7 instrumented workflow | GPU (any card), resumable, 3,660 calls |
 | 07b | B6 ledgers again with a doubled token limit; E7b with the needed fact in a remembered document (amendment 5) | GPU (any card), resumable, 860 calls |
+| 08 | Figures (600 dpi) and final tables | CPU, no model calls |
 
 ## Licence
 

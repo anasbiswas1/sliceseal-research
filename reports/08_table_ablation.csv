@@ -1,0 +1,8 @@
+variant,removes,method,pairs_both_right,decided,delta,bytes,witness_valid,tamper_cases,tamper_wrong,linkage_recovery
+SliceSeal (final),all parts,SliceSeal-M,1.0,1.0,0.0731562499999999,9665.027916666666,1.0,11506,0,0.122763492063492
+"A1 inclusion only, sound reading",no coverage evidence,A1s,0.0,0.0,0.0,0.0,,0,0,
+"A1 inclusion only, unknown read as absent",no coverage evidence,A1n,1.0,1.0,0.0085208333333333,0.0,1.0,11506,6726,
+A2 global tokens,no incident keys,A2,1.0,1.0,0.0731562499999999,9664.655416666666,1.0,0,0,0.2055650793650793
+A3 no witness (answer-only),no witness path,B7,1.0,1.0,0.0,64.0,0.0,11506,0,
+forward clean proof only,no backward proof,SliceSeal-F,1.0,1.0,0.1097395833333333,14803.677083333334,1.0,11506,0,0.1213420634920634
+backward clean proof only,no forward proof,A4,1.0,1.0,0.0871041666666666,10867.510416666666,1.0,11506,0,0.1221960317460317
