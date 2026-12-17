@@ -1,0 +1,86 @@
+{
+  "dry_run": false,
+  "model": "Qwen/Qwen2.5-7B-Instruct-GPTQ-Int4",
+  "calls": 3660,
+  "pilot": {
+    "ledger_truncated": 0.0,
+    "auditor_truncated": 0.0,
+    "ledger_prompt_tokens_max": 1604,
+    "ledger_completion_tokens_max": 1173,
+    "auditor_prompt_tokens_max": 2834,
+    "limits_used": {
+      "auditor": 200,
+      "ledger_write": 1500,
+      "writer": 300,
+      "reviewer": 300
+    }
+  },
+  "accuracy": {
+    "B1": 0.49,
+    "B6": 0.4825,
+    "B2": 0.4825,
+    "B3": 0.46,
+    "B4": 0.4925,
+    "B5": 0.51,
+    "B5s": 0.5275,
+    "SliceSeal": 0.7825
+  },
+  "false_clearance": {
+    "B1": 0.25,
+    "B6": 0.325,
+    "B2": 0.405,
+    "B3": 0.515,
+    "B4": 0.115,
+    "B5": 0.075,
+    "B5s": 0.15,
+    "SliceSeal": 0.02
+  },
+  "false_accusation": {
+    "B1": 0.765,
+    "B6": 0.635,
+    "B2": 0.56,
+    "B3": 0.475,
+    "B4": 0.885,
+    "B5": 0.885,
+    "B5s": 0.795,
+    "SliceSeal": 0.41
+  },
+  "unknown": {
+    "B1": 0.0025,
+    "B6": 0.0375,
+    "B2": 0.035,
+    "B3": 0.045,
+    "B4": 0.0075,
+    "B5": 0.01,
+    "B5s": 0.0,
+    "SliceSeal": 0.0025
+  },
+  "pairs_both_right": {
+    "B1": 0.015,
+    "B6": 0.065,
+    "B2": 0.0,
+    "B3": 0.045,
+    "B4": 0.005,
+    "B5": 0.09,
+    "B5s": 0.12,
+    "SliceSeal": 0.57
+  },
+  "verifier_correct_signed": 1.0,
+  "b6_grants_kept": 0.8164892977392977,
+  "b6_truncated": 0.185,
+  "e7": {
+    "available": {
+      "precision": 0.7222222222222224,
+      "recall": 1.0,
+      "missed_memory_use": 0.0,
+      "spurious_unused_context": 0.8333333333333334
+    },
+    "declared": {
+      "precision": 1.0,
+      "recall": 0.45555555555555555,
+      "missed_memory_use": 0.0,
+      "spurious_unused_context": 0.0
+    }
+  },
+  "e7_memory_leak": 0.0
+}

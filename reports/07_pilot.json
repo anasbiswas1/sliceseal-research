@@ -1,0 +1,13 @@
+{
+  "ledger_truncated": 0.0,
+  "auditor_truncated": 0.0,
+  "ledger_prompt_tokens_max": 1604,
+  "ledger_completion_tokens_max": 1173,
+  "auditor_prompt_tokens_max": 2834,
+  "limits_used": {
+    "auditor": 200,
+    "ledger_write": 1500,
+    "writer": 300,
+    "reviewer": 300
+  }
+}

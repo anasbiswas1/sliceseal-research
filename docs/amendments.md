@@ -101,3 +101,22 @@ it is run. Plan v2 itself (docs/plan_v2.md) is not edited.
 3. **Against B8.** B8 settled 0.169 with mean export size 19515 bytes against
    9665; equivalent under the rule of amendment 2: no.
 4. **Decision:** proceed: the method carries the paper. The language-model studies (notebook 07) run next.
+
+
+## Amendment 4 (notebook 07, 17 December 2026): the language-model studies
+
+1. **One GPU notebook.** E6 (ledgers B6 and the LLM auditor) and E7 run in notebook 07 with one locally served model,
+   Qwen2.5-7B-Instruct (GPTQ Int4) under vLLM, temperature 0; 3,660 calls (800 ledger calls, 2,800 auditor calls,
+   60 workflow calls: E7 has 30 cases and two agents per case).
+2. **E6 subset.** 200 accepted main pairs, as even as possible over the six families (34, 34, 33, 33, 33, 33), drawn
+   with a fixed seed; both twins, so 400 traces.
+3. **Renderings.** Every rendering writes a read as "read D and saved its copy as V", so the copy that later events
+   use can be followed. The SliceSeal rendering adds one 'Complete:' line for each list the verified evidence opens
+   (every use of a version, every approval for a version and recipient, the event that made a version, every
+   delivery to a recipient), because the model cannot read the commitment proofs. The rendering is built only after
+   the deterministic verifier has accepted the evidence and agrees with the truth; the verifier's verdict is the
+   method's verdict, the model's is a reading study.
+4. **Limits.** Auditor replies up to 200 tokens; ledgers up to 1,500 tokens; workflow replies up to 300 tokens. A
+   reply with no verdict is counted as unparsed and as not correct. A pilot on the first 20 traces, part of the run
+   so no extra calls, measures prompt lengths and truncation; if more than 5 in 100 ledgers or audits are cut off,
+   the limit for every call of that kind is doubled (reports/07_pilot.json).

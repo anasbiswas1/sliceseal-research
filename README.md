@@ -36,6 +36,7 @@ checker receives and opposite in verdict.
 | 04 | Development tamper, linkage and unconditioned runs; gate G1; choice of the clean certificate; primary outcome and margin; freeze (amendment 2) and the main set | CPU, no model calls |
 | 05 | Main results: E1 decisions, witnesses, disclosure and cost on 1,200 pairs; the unconditioned cohort; E2 tampering; E3 linkage on 500 incident groups | CPU, no model calls |
 | 06 | E4 ablations, E5 scaling and gate G2 (amendment 3) | CPU, no model calls |
+| 07 | Language-model studies with Qwen2.5-7B-Instruct served locally: E6 ledgers (B6) and the LLM auditor over seven renderings; E7 instrumented workflow | GPU (any card), resumable, 3,660 calls |
 
 ## Licence
 
