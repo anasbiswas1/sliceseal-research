@@ -1,0 +1,36 @@
+{
+  "dry_run": false,
+  "calls": 860,
+  "ledger_limit": 3000,
+  "b6_truncated": 0.0325,
+  "b6_grants_kept": 0.8205469194105558,
+  "b6_accuracy": 0.4775,
+  "b6_false_clearance": 0.315,
+  "b6_false_accusation": 0.66,
+  "b6_pairs_both_right": 0.05,
+  "sliceseal_minus_b6": [
+    0.305,
+    0.2624375000000001,
+    0.35
+  ],
+  "e7b": {
+    "context": {
+      "cases": 15,
+      "d_used": 1.0,
+      "d_used_after_review": 1.0,
+      "available_missed_d": 0.0,
+      "declared_missed_d": 0.4666666667,
+      "available_precision": 0.8,
+      "declared_recall": 0.5888888889
+    },
+    "memory": {
+      "cases": 15,
+      "d_used": 1.0,
+      "d_used_after_review": 1.0,
+      "available_missed_d": 1.0,
+      "declared_missed_d": 1.0,
+      "available_precision": 0.6888888889,
+      "declared_recall": 0.4777777778
+    }
+  }
+}

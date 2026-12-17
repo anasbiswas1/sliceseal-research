@@ -1,0 +1,31 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "pytest": "9.2.0",
+  "cryptography": "51.0.0",
+  "matplotlib": "3.10.0",
+  "vllm": "0.35.0",
+  "torch": "2.14.0",
+  "transformers": "5.24.1",
+  "openai": "2.54.0",
+  "git_head_before_commit": "29648e0c497a10db7f7cda79e0a5c79cba76da9b",
+  "card": {
+    "gpu": "NVIDIA L4",
+    "capability": "8.9",
+    "memory_gib": 22.03
+  },
+  "model": {
+    "tag": "qwen7b",
+    "model": "Qwen/Qwen2.5-7B-Instruct-GPTQ-Int4",
+    "base": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "serve": {
+    "port": 8000,
+    "frac": 0.85,
+    "max_len": 8192,
+    "dtype": "float16"
+  },
+  "dry_run": false
+}

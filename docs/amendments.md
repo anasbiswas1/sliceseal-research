@@ -120,3 +120,15 @@ it is run. Plan v2 itself (docs/plan_v2.md) is not edited.
    reply with no verdict is counted as unparsed and as not correct. A pilot on the first 20 traces, part of the run
    so no extra calls, measures prompt lengths and truncation; if more than 5 in 100 ledgers or audits are cut off,
    the limit for every call of that kind is doubled (reports/07_pilot.json).
+
+
+## Amendment 5 (notebook 07b, 17 December 2026): longer ledgers and a remembered document the task needs
+
+1. **B6 ledgers.** The pilot of notebook 07 cut no ledger in its 20 traces, but over all 400 traces 74 ledgers
+   reached the 1,500-token limit. The pilot rule of amendment 4 is applied to the whole run: every ledger is written
+   again with a 3,000-token limit and audited again (800 calls). The B6 row of the results uses the 3,000-token run;
+   the 1,500-token run stays in reports/07_*.
+2. **E7b.** In E7 the writer never used the remembered restricted document, so the memory gap could not be seen. E7b
+   gives the remembered document the one fact the task asks for (the agreed date): 15 cases keep it in the writer's
+   memory and 15 put it in the context as the control; 60 calls. Use is read from the document's reference code or
+   the date in the note.

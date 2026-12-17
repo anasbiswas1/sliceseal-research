@@ -46,3 +46,16 @@ def test_parse_and_lineage():
     assert s["memory_leak"] and s["available_missed_memory"] and s["declared_missed_memory"]
     assert s["available_spurious_distractor"] and not s["declared_spurious_distractor"]
     assert not s["leak_survives_review"]
+
+
+def test_workflow_b():
+    cs = ls.workflow_cases_b(4)
+    m, c = cs[1], cs[0]
+    assert m["memory"] and not c["memory"]
+    assert m["docs"]["D"] not in ls.writer_messages_b(m)[1]["content"] and m["docs"]["D"] in ls.writer_messages_b(m)[0]["content"]
+    assert c["docs"]["D"] in ls.writer_messages_b(c)[1]["content"]
+    note = f"The date is {m['date']}, see {m['codes']['A']}.\nUSED: A, B"
+    s = ls.lineage_scores(m, note, note, avail=ls.available_b(m))
+    assert s["memory_leak"] and s["available_missed_memory"] and s["declared_missed_memory"] and s["leak_survives_review"]
+    s2 = ls.lineage_scores(c, note, note, avail=ls.available_b(c))
+    assert not s2["available_missed_memory"]
