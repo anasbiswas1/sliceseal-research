@@ -1,0 +1,21 @@
+method,truth,n,decided,correct,display
+A4,clean,690,1.0,1.0,A4
+A4,violation,310,1.0,1.0,A4
+B1,clean,690,1.0,1.0,B1
+B1,violation,310,1.0,1.0,B1
+B2,clean,690,0.02608695652173913,0.02608695652173913,B2
+B2,violation,310,0.0,0.0,B2
+B2c,clean,690,1.0,0.02608695652173913,B2c
+B2c,violation,310,1.0,1.0,B2c
+B2p,clean,690,1.0,1.0,B2p
+B2p,violation,310,1.0,0.0,B2p
+B5s,clean,690,1.0,1.0,B5s
+B5s,violation,310,1.0,1.0,B5s
+B7,clean,690,1.0,1.0,B7
+B7,violation,310,1.0,1.0,B7
+B8,clean,690,1.0,1.0,B8
+B8,violation,310,1.0,1.0,B8
+SliceSeal-F,clean,690,1.0,1.0,SliceSeal-F (forward only)
+SliceSeal-F,violation,310,1.0,1.0,SliceSeal-F (forward only)
+SliceSeal-M,clean,690,1.0,1.0,SliceSeal
+SliceSeal-M,violation,310,1.0,1.0,SliceSeal

@@ -1,0 +1,21 @@
+{
+  "final_method": "SliceSeal-M",
+  "main_pairs": 1200,
+  "final_pairs_both_right": 1.0,
+  "final_decided": 1.0,
+  "final_delta": 0.07315624999999999,
+  "b5s_delta": 1.0,
+  "b8_delta": 0.16909375,
+  "primary_reduction_vs_b5s": 0.9268437500000001,
+  "primary_ci": [
+    0.9250729166666667,
+    0.9286252604166666
+  ],
+  "final_wrong_under_tampering": 0,
+  "final_tamper_cases": 11506,
+  "unsigned_wrong_under_tampering": 27318,
+  "b2_unconditioned_decided": 0.018,
+  "final_recovery_e3": 0.12276349206349206,
+  "b5_recovery_e3": 0.13762936507936507,
+  "b4_recovery_e3": 0.6782984126984126
+}
