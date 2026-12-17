@@ -1,0 +1,16 @@
+{
+  "delta_F": 0.10666666666666667,
+  "delta_M": 0.06791666666666667,
+  "delta_M_minus_F": -0.03875,
+  "ci95": [
+    -0.049794270833333334,
+    -0.0284375
+  ],
+  "shown_events_F": 9.9125,
+  "shown_events_M": 6.470833333333333,
+  "bytes_F": 14579.525,
+  "bytes_M": 9446.541666666666,
+  "traces_where_M_settles_more": 13,
+  "backward_chosen_share_clean_twins": 0.6833333333333333,
+  "final": "SliceSeal-M"
+}

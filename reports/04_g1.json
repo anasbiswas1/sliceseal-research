@@ -1,0 +1,13 @@
+{
+  "acceptance_every_family": true,
+  "noise_fit": true,
+  "placeholder_c_one_twin_per_pair": true,
+  "placeholder_p_one_twin_per_pair": true,
+  "placeholder_sound_decides_nothing": true,
+  "sliceseal_f_every_pair": true,
+  "sliceseal_m_every_pair": true,
+  "b5s_every_pair": true,
+  "signed_no_wrong_under_tampering": true,
+  "settled_probe_answers_true": true,
+  "passed": true
+}

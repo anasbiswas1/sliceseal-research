@@ -64,3 +64,28 @@ it is run. Plan v2 itself (docs/plan_v2.md) is not edited.
    counts are kept while entries are removed or altered) and a rebuilt proof (every tree recomputed from the
    remaining records and attached to the original manifest); stale-checkpoint and splice edits use a fully valid
    projection of another snapshot or incident. The worst outcome over the attempts is reported.
+
+
+## Amendment 2 (notebook 04, 17 December 2026): gate G1, the final clean certificate, the freeze
+
+1. **Gate G1 passed** on the development set (reports/04_g1.json): every family accepted 20 pairs with identical
+   placeholder inputs; B2c and B2p get exactly one twin of every pair right and B2 decides none; SliceSeal-F,
+   SliceSeal-M and B5s decide every intact pair; no signed method gave a wrong decisive verdict under the ten edits;
+   every settled probe answer is true.
+2. **Final method.** The final SliceSeal uses the adaptive clean certificate (SliceSeal-M: the exporter builds the forward and the backward clean proofs and sends the one that shows fewer events). On the development set the mean share of unrelated probes
+   settled was 0.107 for the forward proof and 0.068 for the adaptive one
+   (paired difference -0.039, 95% interval -0.050 to
+   -0.028). The violation proof and the verifier are unchanged; the forward-only and
+   backward-only proofs stay as ablations (SliceSeal-F, A4). A2 uses the same certificate with global tokens.
+3. **Primary outcome and margin**, fixed before the main run: the paired reduction in the share of unrelated probe
+   questions settled (M5) against B5s on the same traces; smallest useful reduction 0.50.
+4. **Gate G2 rules**, fixed before the main run: mandatory, no wrong decisive verdict for the final method in E0 and
+   E2 and every intact main pair decided; trade-off, the primary reduction with its 95% interval wholly beyond
+   0.50; B8 counts as equivalent if its mean share settled exceeds the final method's by less than 0.01 and its
+   mean export size is within 10 percent.
+5. **Freeze.** Source digests, namespaces and sizes are in reports/04_freeze.json. Main set: 200 accepted pairs per
+   family (namespace main, fingerprint 86cc4589406253a1); unconditioned cohort 1,000 workflows
+   (uncond); 500 incident groups (cross); scaling traces (scale).
+6. **Notebook layout.** The three language-model studies (E6 ledgers, E6 auditor, E7 workflow) run in one GPU
+   notebook, 07, so that one GPU session and one model server serve all 3,660 calls (800 ledger calls, 2,800
+   auditor calls, 60 workflow calls); figures and final tables move to notebook 08.

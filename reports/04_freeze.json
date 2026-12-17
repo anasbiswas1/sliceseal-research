@@ -1,0 +1,38 @@
+{
+  "final_method": "SliceSeal-M",
+  "primary_outcome": "paired reduction in delta (M5) against B5s on the same traces",
+  "primary_margin": 0.5,
+  "primary_margin_meaning": "the final method settles at least 50 fewer of every 100 unrelated probe questions than B5s, mean paired difference with the 95% bootstrap interval wholly beyond 0.50",
+  "b8_equivalence_rule": "B8 counts as equivalent if its mean delta exceeds the final method's by less than 0.01 and its mean export size is within 10 percent",
+  "mandatory_g2": "no wrong decisive verdict for the final method in E0 and E2, and every intact main pair decided",
+  "namespaces": {
+    "main_pairs": "main",
+    "unconditioned": "uncond",
+    "cross_incident": "cross",
+    "scaling": "scale"
+  },
+  "sizes": {
+    "main_pairs_per_family": 200,
+    "unconditioned": 1000,
+    "cross_incident_groups": 500,
+    "scaling_reps": 2,
+    "e6_subset_pairs": 200
+  },
+  "source_sha256": {
+    "src/simulator.py": "24fc1f4067b44546284d8013d2594cb4e3b8196aa4201e80760529d46746c19f",
+    "src/probes.py": "68dc8e6ad05ada475f8f264502aa6644756f1e0e6c4f79874790957b72034d15",
+    "src/policy.py": "6c1ae1f4c59c6ca6f893f3c207853774671473a73a8581a62059f5813c9bd0c5",
+    "src/schema.py": "253cc35aff5f486b75c6d911272e5cea9ab0d622a4d941de1524406af39fb33e",
+    "src/projection.py": "e94bf321ee0bb97f3045b792801f3a65b530049255007d52e93d0ee61deab840",
+    "src/exporter.py": "f9650af547798d158cb1f15c3bed69daf7026695291d2fcb627dca06b9beec15",
+    "src/verifier.py": "d5819b5bdd5ee4fbf39c12ac38df1368107fc2da5b647f01fdc380559c1277af",
+    "src/tamper.py": "8bc9b66c025a22105d941d35a65b672a5317276b950cd3c91b46841fa87a2019",
+    "src/baselines.py": "7804502825e86cb06fce7bc209081f796b5d8f45d5780436d3735ab357aa82a3",
+    "src/attacker.py": "2154306d8f05a1913ab06949929de2d5c4a713c5b9d27d360d47315875cbb8cd",
+    "src/metrics.py": "eb8561010e516ccc69e188f3102bfa0c9faa25cc294c2b00b2bd1b3be9ecb839",
+    "src/config.py": "e05ab0dd80c5bdb305d43bad282162ea61ffeccbd1bfc93e117936bbc68c048d"
+  },
+  "main_fingerprint": "86cc4589406253a19496197ad1080e34d470d581a493d17ff6e75bfabb797662",
+  "main_accepted": 1200,
+  "main_rejected": 0
+}
