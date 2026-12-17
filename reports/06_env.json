@@ -1,0 +1,10 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "pytest": "9.2.0",
+  "cryptography": "51.0.0",
+  "matplotlib": "3.10.0",
+  "git_head_before_commit": "acb73f2a0b9ac8a18059bd2f86f5b14c88b8cd2e"
+}

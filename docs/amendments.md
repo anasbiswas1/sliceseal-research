@@ -89,3 +89,15 @@ it is run. Plan v2 itself (docs/plan_v2.md) is not edited.
 6. **Notebook layout.** The three language-model studies (E6 ledgers, E6 auditor, E7 workflow) run in one GPU
    notebook, 07, so that one GPU session and one model server serve all 3,660 calls (800 ledger calls, 2,800
    auditor calls, 60 workflow calls); figures and final tables move to notebook 08.
+
+
+## Amendment 3 (notebook 06, 17 December 2026): gate G2
+
+1. **Mandatory rules.** E0 passed (notebook 02); the final method gave no wrong decisive verdict in
+   11506 tampered main cases (E2); every intact main pair was decided correctly: met.
+2. **Primary outcome.** The final method settled 0.073 of the unrelated probe questions on average, B5s
+   1.000; paired reduction 0.927 with the lower end of its 95% interval at 0.925, against
+   the margin of 0.50: met.
+3. **Against B8.** B8 settled 0.169 with mean export size 19515 bytes against
+   9665; equivalent under the rule of amendment 2: no.
+4. **Decision:** proceed: the method carries the paper. The language-model studies (notebook 07) run next.

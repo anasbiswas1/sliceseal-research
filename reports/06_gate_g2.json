@@ -1,0 +1,16 @@
+{
+  "mandatory_e0_passed": true,
+  "mandatory_e2_no_wrong": true,
+  "mandatory_every_pair_decided": true,
+  "primary_reduction_vs_b5s": 0.92684375,
+  "primary_ci_low": 0.9250729166666668,
+  "primary_margin": 0.5,
+  "primary_met": true,
+  "delta_final": 0.07315624999999999,
+  "delta_b8": 0.16909375,
+  "bytes_final": 9665.027916666666,
+  "bytes_b8": 19515.295416666668,
+  "b8_equivalent": false,
+  "passed": true,
+  "decision": "proceed: the method carries the paper"
+}
